@@ -10,16 +10,14 @@ function createCard(item) {
     const { expirationDate, image,  } = item
     return `
     <article class="card">
-    <img class="card__image" src="${BASE_URL}${image.url}" alt="${}" />
-                    <img
-                        class="card__image"
-                        src="https://via.placeholder.com/300x200"
-                        alt="Название" />
+    <img class="card__image" src="${BASE_URL}${image.url}" alt="${item.product}"/> 
+
                     <div class="card__body">
                         <h2 class="card__title">${item.product}</h2>
-                        <h3 class="card__title">${item.brand}</h3>
-                        <h3 class="card__title">${item.color}</h3>
-                        <p class="card__text">${item.structure}</p>
+                        <p class="card__title">${item.brand}</p>
+                        <p class="card__title">${item.color}</p>
+                        <p class="card__title">${item.structure}</p>
+                        <p class="card__text">${item.expirationDate}</p>
                         <div class="card__footer">
                             <span class="card__price">${item.price} ₽</span>
                             <span class="badge badge--yes">В наличии</span>
